@@ -3,7 +3,7 @@
 <recovery>
 	<details>
 		<resolution width="320" height="480" />
-		<author>TeamWin</author>
+		<author>TeamCyanRec.</author>
 		<title>Backup Naowz</title>
 		<description>Default basic theme</description>
 		<preview>preview.jpg</preview>
@@ -198,7 +198,7 @@
 			<object type="text" color="%text_color%">
 				<font resource="font" />
 				<placement x="65" y="3" />
-				<text>TeamWin Recovery v%tw_version%</text>
+				<text>CyanRecovery v%tw_version%</text>
 			</object>
 
 			<object type="text" color="%text_color%">
@@ -466,7 +466,7 @@
 				<font resource="font" color="%button_text_color%" />
 				<text>Reboot</text>
 				<image resource="main_button" />
-				<action function="page">reboot</action>
+				<action function="page">reboot to CM</action>
 			</object>
 
 			<object type="template" name="footer" />
@@ -478,7 +478,7 @@
 			<object type="text" color="%text_color%">
 				<font resource="font" />
 				<placement x="%center_x%" y="%row1_header_y%" placement="5" />
-				<text>Select Zip to Install</text>
+				<text>Select Package to Install</text>
 			</object>
 
 			<object type="button">
@@ -539,13 +539,13 @@
 			<object type="text" color="%text_color%">
 				<font resource="font" />
 				<placement x="%center_x%" y="%row1_text_y%" placement="5" />
-				<text>This operation may install incompatible</text>
+				<text>This operation can install incompatible software</text>
 			</object>
 
 			<object type="text" color="%text_color%">
 				<font resource="font" />
 				<placement x="%center_x%" y="%row2_text_y%" placement="5" />
-				<text>software and render your device unusable.</text>
+				<text>And make your device Non-Cyanogenmod or bricked.</text>
 			</object>
 
 			<object type="text" color="%text_color%">
@@ -575,13 +575,13 @@
 			<object type="text" color="%text_color%">
 				<font resource="font" />
 				<placement x="%center_x%" y="%row7_text_y%" placement="5" />
-				<text>Press back to cancel adding this zip.</text>
+				<text>Press back to cancel this package.</text>
 			</object>
 
 			<object type="checkbox">
 				<placement x="%col1_x%" y="%row8_text_y%" />
 				<font resource="font" color="%text_color%" />
-				<text>Zip file signature verification.</text>
+				<text>package signature verification.</text>
 				<data variable="tw_signed_zip_verify" />
 				<image checked="checkbox_true" unchecked="checkbox_false" />
 			</object>
@@ -590,7 +590,7 @@
 				<condition var1="tw_has_injecttwrp" var2="1" />
 				<placement x="%col1_x%" y="%row10_text_y%" />
 				<font resource="font" color="%text_color%" />
-				<text>Inject TWRP after install.</text>
+				<text>Inject CyanRecovery after install.</text>
 				<data variable="tw_inject_after_zip" />
 				<image checked="checkbox_true" unchecked="checkbox_false" />
 			</object>
@@ -604,7 +604,7 @@
 			<object type="slider">
 				<placement x="%slider_x%" y="%slider_y%" placement="5" />
 				<resource base="slider" used="slider-used" touch="slider-touch" />
-				<action function="flash">flash_zip</action>
+				<action function="flash">flash_package</action>
 			</object>
 
 			<object type="text" color="%text_color%">
@@ -618,7 +618,7 @@
 				<condition var1="tw_zip_queue_count" op="!=" var2="10"></condition>
 				<placement x="%col1_x%" y="%row_queue_y%" />
 				<font resource="font" color="%button_text_color%" />
-				<text>Add More Zips</text>
+				<text>Add More packages</text>
 				<image resource="main_button" />
 				<action function="page">install</action>
 			</object>
@@ -627,7 +627,7 @@
 				<highlight color="%highlight_color%" />
 				<placement x="%col2_x%" y="%row_queue_y%" />
 				<font resource="font" color="%button_text_color%" />
-				<text>Clear Zip Queue</text>
+				<text>Clear Package Line</text>
 				<image resource="main_button" />
 				<actions>
 					<action function="queueclear"></action>
@@ -645,7 +645,7 @@
 
 			<object type="action">
 				<touch key="home" />
-				<action function="page">main</action>
+				<action function="page">Main</action>
 			</object>
 
 			<object type="template" name="footer" />
@@ -686,7 +686,7 @@
 			<object type="text" color="%text_color%">
 				<font resource="font" />
 				<placement x="%center_x%" y="%row1_header_y%" placement="5" />
-				<text>Zip Install Complete</text>
+				<text>Package Install Completed</text>
 			</object>
 
 			<object type="console">
