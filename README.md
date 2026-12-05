@@ -8,17 +8,15 @@ if you want to look like you can:
 3.Convert my images to your device's resolution
 Want to suport? Please pm at xda and i might get you on the team.
 To compile:
+#
 Repo init https://github.com/telemoveisvelhos1714-lgtm/android_bootable_recovery_CyanRecovery -b android-4.3
 #
-Repo sync -j$(nproc) 
-#
-and 
+Repo sync -j$(nproc)  
 #
 source build/envsetup.sh
 #
 #
-Lunch 
-Select your device
+Lunch (and Select your device)
 #
 make -j$(nproc) bootimage (or make -j$(nproc) recovery)
 #
